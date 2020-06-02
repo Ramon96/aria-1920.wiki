@@ -30,4 +30,4 @@ We hebben deze week Joost ontmoet, hij heeft ons uitgelegd wat hij van ons tijde
 
 We zijn uiteindlijk begonnen met het implementeren van de style's van spotify en de spotify SDK
 
-## Week 3
+## Week 2
