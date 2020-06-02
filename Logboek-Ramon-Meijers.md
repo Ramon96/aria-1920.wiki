@@ -28,6 +28,27 @@ Met deze plugin kunnen wij in onze code Todo's defineren. We krijgen dan in onze
 ### De ontmoeting van Joost
 We hebben deze week Joost ontmoet, hij heeft ons uitgelegd wat hij van ons tijdens deze opdracht verwacht. Het was precies wat we hadden verwacht van de case. Ook vertelde Joost waar de Prioriteiten lagen en hoe hij verwacht dat het eruit zou zien.  
 
-We zijn uiteindlijk begonnen met het implementeren van de style's van spotify en de spotify SDK
+Na het gesprek zijn we gelijk begonnen met het schrijven van de debriefing, toen we de debriefing dinsdag hadden bleek dat wij de opdracht goed begrepen hadden en had joost nog duidelijkheid gegeven waar dat bij ons nog nodig was.
+
+
+We zijn uiteindlijk begonnen met het implementeren van de style's van spotify en de spotify SDK. 
 
 ## Week 2
+
+### Coaching gesprek
+We hebben van onze coach als tip mee gekregen om ons meer op de style te focussen omdat Joost visueel gesteld is. Dit advies hadden we meteen opgevolgd
+
+Toen we Joost ons werk lieten zien was hij verast met wat we allemaal hadden en was hij erg blij met onze voortgang. 
+
+### Code en Design review
+Uit de Code review hadden we als tip meegreken om aan pair programming te doen. Samen op 1 computer te werken. Het heeft veel voordelen
+* Het is leuk
+* Het bespaard het later uitleggen van elkaars code
+* Betere code qualiteit
+* Je leert elkaar
+
+Omdat dat Tomas als tip had meegrekren om het project in Nuxt te gooien zag we de ultieme kans om dit in te gaan zetten.
+
+Voor de design review had ik gevraagd hoe we ervoor kunnen zorgen dat blinden mensen op de hoogte gesteld worden van onverwachte pop-ups, koop gaf aan dat we dat kunnen bereiken doormiddel van Aria labels.
+
+Tijdens de pair programming hebben we hele mooie voortgang kunnen maken en zijn we doormiddel van nuxt net zover gekomen als we voorheen waren, alleen moet ik wel zeggen dat het nu allemaal net even iets complexer zit dan voorheen.
