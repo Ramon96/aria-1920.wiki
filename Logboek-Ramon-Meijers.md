@@ -52,3 +52,15 @@ Omdat dat Tomas als tip had meegrekren om het project in Nuxt te gooien zag we d
 Voor de design review had ik gevraagd hoe we ervoor kunnen zorgen dat blinden mensen op de hoogte gesteld worden van onverwachte pop-ups, koop gaf aan dat we dat kunnen bereiken doormiddel van Aria labels.
 
 Tijdens de pair programming hebben we hele mooie voortgang kunnen maken en zijn we doormiddel van nuxt net zover gekomen als we voorheen waren, alleen moet ik wel zeggen dat het nu allemaal net even iets complexer zit dan voorheen.
+
+## Week 3
+Deze week ging een stuk beter voor mij. Ik had meer het idee dat ik meer actief kon deelnemen aan het project omdat ik de omgeving beter begon te begrijpen. Ik kon eindelijk met nuttige suggesties komen en zelf ook het een en andere functionaliteit bijdragen. Ik heb me deze week bezig gehouden met de componenten van de Api's. Ik heb de componenten eerst opgebouwd dat ze hardcoded werken en dan is het mijn plan om ze daarna dynamisch op te zetten.
+
+## Week 4
+Dit was de leukste week van het project. Waarom? Tomas en ik zijn samen gekomen, lekker logeren en hebben er iets gezelligs van gemaakt. We hebben lekker een muziek op de achtergrond aangezet en we zijn lekker aan het werk geweest. Ik heb me deze week bezig gehouden om de Api's dynamisch samen te laten werken en om ze eruit te laten zien zoals ze ontworpen zijn. Ook heb ik ervoor gezorgd dat als het nummer veranderd dat de componenten updaten.
+
+Er moet nog wel gekeken worden dat als een handle niet aanwezig is (De artiest maakt bijvoorbeeld geen gebruik van Instagram) Dat de component uit de vieuw word gehaald.
+
+Ook blijkt dat heroku is geblacklist waardoor de instagram embed niet werkt wanneer hij gedeployed is. Hier baalde ik ontzetten van en heeft me flink in een slechte bui gezet.
+
+## Weeek 5
