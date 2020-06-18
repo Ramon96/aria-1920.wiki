@@ -24,18 +24,15 @@ Tot slot maken Tomas en ik gebruik van een VSCode plugin genaamd Todotree.
 Met deze plugin kunnen wij in onze code Todo's defineren. We krijgen dan in onze plugin een lijst met de todo's die we aanmaken, en we kunnen dan allebij in onze tijd ernaar kijken als we even niks te doen hebben. Dit zijn typische kleine taken van, // Todo remove the console log's, // Todo add comments to explain this function.
 
 ### De ontmoeting van Joost
-We hebben deze week Joost ontmoet, hij heeft ons uitgelegd wat hij van ons tijdens deze opdracht verwacht. Het was precies wat we hadden verwacht van de case. Ook vertelde Joost waar de Prioriteiten lagen en hoe hij verwacht dat het eruit zou zien.  
+We hebben deze week Joost ontmoet, hij heeft ons uitgelegd wat hij van ons tijdens deze opdracht verwacht. Het was precies wat we hadden verwacht van de case. Ook vertelde Joost waar de Prioriteiten lagen en hoe hij verwacht dat het eruit zou zien. Hierover kan je in de readme lezen. 
 
 Na het gesprek zijn we gelijk begonnen met het schrijven van de debriefing, toen we de debriefing dinsdag hadden bleek dat wij de opdracht goed begrepen hadden en had joost nog duidelijkheid gegeven waar dat bij ons nog nodig was.
-
-
 We zijn uiteindlijk begonnen met het implementeren van de style's van spotify en de spotify SDK. 
 
 ## Week 2
 
 ### Coaching gesprek
 We hebben van onze coach als tip mee gekregen om ons meer op de style te focussen omdat Joost visueel gesteld is. Dit advies hadden we meteen opgevolgd
-
 Toen we Joost ons werk lieten zien was hij verast met wat we allemaal hadden en was hij erg blij met onze voortgang. 
 
 ### Code en Design review
@@ -49,13 +46,102 @@ Omdat dat Tomas als tip had meegrekren om het project in Nuxt te gooien zag we d
 
 Voor de design review had ik gevraagd hoe we ervoor kunnen zorgen dat blinden mensen op de hoogte gesteld worden van onverwachte pop-ups, koop gaf aan dat we dat kunnen bereiken doormiddel van Aria labels.
 
-Tijdens de pair programming hebben we hele mooie voortgang kunnen maken en zijn we doormiddel van nuxt net zover gekomen als we voorheen waren, alleen moet ik wel zeggen dat het nu allemaal net even iets complexer zit dan voorheen.
+Tijdens de pair programming hebben we hele mooie voortgang kunnen maken en zijn we doormiddel van nuxt net zover gekomen als we voorheen waren, alleen moet ik wel zeggen dat het nu allemaal net even iets complexer zit dan voorheen. Ik begon sneller me aandacht te verliezen omdat ik nog niet zo goed bepreep hoe nuxt in elkaar zat. Ik kon me wel nuttig maken door ervoor te zorgen dat nuxt onze herbruikbare assets kon inladen.
+
+In nuxt heb je diverse mapjes voor verschillende doeleindes. Mijn eerste doel was om ervoor te zorgen dat we een main scss bestand hadden die we konden inladen. 
+
+Binnen de scss bestand heb ik wat globale classes aangemaakt. (Je wilt in nuxt namelijk per component de speciefieke stylingen toepassen).
+In de configiratie van nuxt kon ik dan doormiddel van `'@nuxtjs/style-resources'` styles inladen. 
+
+```javascript
+  styleResources: {
+    scss: [
+      '~/css/main.scss'
+    ]
+  },
+```
+vervolgends heb ik de lettertypen in een assets folder kunnen stoppen en in mijn main.scss kunnen inladen doormiddel van `../assets/`
+Ook heb ik in de scss een functie toegevoegd waarmee je kleuren kan inladen. zo kan je bijvoorbeeld op een element color(Primair) aanroepen. als je dan in scss de primaire kleur veranderd dan veranderd dat door het hele bestand.
+
+Het inladen van al deze bestanden ging in het begin niet helemaal soepel om dat ik nog niet helemaal begreep hoe dat werkte.
+je kan je folders namelijk op meerdere manier localiseren binnen nuxt.
 
 ## Week 3
 Deze week ging een stuk beter voor mij. Ik had meer het idee dat ik meer actief kon deelnemen aan het project omdat ik de omgeving beter begon te begrijpen. Ik kon eindelijk met nuttige suggesties komen en zelf ook het een en andere functionaliteit bijdragen. Ik heb me deze week bezig gehouden met de componenten van de Api's. Ik heb de componenten eerst opgebouwd dat ze hardcoded werken en dan is het mijn plan om ze daarna dynamisch op te zetten.
 
+Met hardcoded bedoel ik dan dat ik naar een url fetch waarvan ik zeker weet dat hij bestaat. Als ik er zeker van ben dat het werkt kan ik er later een dynamsiche handle aan hangen. De api's worden als volgt ingeladen.
+
+in onze api folder maken we een folder van de api die we gebruiken bijvoorbeeld youtube.
+dan ziet de folder structuur er ongeveer zo uit:
+```
+api
+|- youtube
+ |- youtube.js
+|- instagram
+ |- instagram.js
+...
+```
+Binnen die folder laden we dan express in en axios.
+wanneer de gebruiker dan op de route komt van onze api dus `https://aria-hva.herokuapps.com/api/{naamvandeapi}/data/{urlVanHandel}
+dan maken wij doormiddel van axios een call naar de api. 
+Vervolgends [destructure](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) wij de array om de gewenste waardes eruit te halen en sturen we dat terug naar het component die de call maakt.
+
+Dat ziet er in code zo uit:
+[youtube.js:](https://github.com/Ramon96/aria-1920/blob/master/api/youtube/youtube.js)
+```javascript
+const express = require('express');
+const router = express.Router();
+
+import axios from 'axios';
+
+async function getUploadsKey(username){
+    const youtubeData = await axios.get(`https://www.googleapis.com/youtube/v3/channels?part=contentDetails&forUsername=${username}&key=${process.env.YOUTUBE_KEY}`)
+    const {
+        items: {
+        [0] :{ 
+            contentDetails: {
+                relatedPlaylists: {
+                    uploads
+                }
+            }
+        }
+    }
+    } = youtubeData.data
+
+
+    return await getVideos(uploads);
+}
+
+async function getVideos(uploadsKey){
+    const playlistData = await axios.get(`https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails,status&playlistId=${uploadsKey}&key=${process.env.YOUTUBE_KEY}`)
+
+    let videos = playlistData.data.items.map(item => {
+        return item.contentDetails.videoId
+    })
+
+    return videos
+}
+
+router.get('/youtube/data/:url', async (req, res) =>{
+    try{
+        const videos = await getUploadsKey(req.params.url)
+        res.send(videos)
+    }
+    catch(err){
+        console.log(err)
+    }
+})
+
+module.exports = router;
+```
+
+
 ## Week 4
-Dit was de leukste week van het project. Waarom? Tomas en ik zijn samen gekomen, lekker logeren en hebben er iets gezelligs van gemaakt. We hebben lekker een muziek op de achtergrond aangezet en we zijn lekker aan het werk geweest. Ik heb me deze week bezig gehouden om de Api's dynamisch samen te laten werken en om ze eruit te laten zien zoals ze ontworpen zijn. Ook heb ik ervoor gezorgd dat als het nummer veranderd dat de componenten updaten.
+Dit was de leukste week van het project. Waarom? Tomas en ik zijn samen gekomen, lekker logeren en hebben er iets gezelligs van gemaakt. We hebben lekker een muziek op de achtergrond aangezet en we zijn lekker aan het werk geweest.
+
+![fun](https://media2.giphy.com/media/3o85xjSETVG3OpPyx2/giphy.gif)
+
+ Ik heb me deze week bezig gehouden om de Api's dynamisch samen te laten werken en om ze eruit te laten zien zoals ze ontworpen zijn. Ook heb ik ervoor gezorgd dat als het nummer veranderd dat de componenten updaten.
 
 Er moet nog wel gekeken worden dat als een handle niet aanwezig is (De artiest maakt bijvoorbeeld geen gebruik van Instagram) Dat de component uit de vieuw word gehaald.
 
