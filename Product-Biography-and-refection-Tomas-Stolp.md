@@ -7,22 +7,44 @@
 We started of with the Kick-off of the project with Joost, Vasilis and of course my partner in crime Ramon.
 We thought initially that we had a general kick-off with everyone and then in the afternoon room for a meeting with the project-leader, Joost. That's why we had a meeting arranged at 13:00. But this wasn't the case. But it didn't really matter, this way we had some time to prepare and then we did the meeting anyway.
 
-During the briefing everything went quite fast. Joost 
+During the briefing everything went quite fast. Joost immediately began telling about the Aria project and about all the stakeholders / organisations and people that are involved in the bigger picture. This helped us immediately with scoping the project actually. Because for instance, it became clear that we’re not here to build a recommendation engine with heavy algorithms and stuff. Joost told us, if we were interested in stuff like that besides the Meesterproef, we can are welcome to get involved and look into the project from different areas / expertises with other people that are involved.
 
-Tijdens de debriefing ging alles vrij vlot. Joost begon te vertellen over het Aria project en de betrokkenen. Een gave uitdagende opdracht voor ons. En mochten we tijd overhouden is het makkelijk om iets te verzinnen waar wij ons op vast kunnen bijten. Omdat het project en wat erbij komt kijken oneindig uitbreidbaar is.
+Anyway, further development and additional features are infinitely expandable. Good to know, but the more important to know what Joost expects us to do and what we expect we can do for him and us in 5 weeks.
 
-Na het gesprek hebben wij gelijk een debriefing geschreven op basis van de briefing van Joost met een oog naar de opdrachtomschrijving zelf. Wat opvalt, maar niet gek is, is dat de opdrachtomschrijving zoals wij die lazen, een stuk duidelijker werd naarmate het gesprek vorderde. Als je iemand spreekt kun je veel beter achterhalen wat iemand precies bedoelt en verder vragen natuurlijk.
+After the meeting Ramon and I wrote a debriefing based on the briefing in relation to the case description. We noticed (which is not really surprising ) that the case description and the way we interpreted it became more clear during the meeting. You can ask stuff if you’re in a conversation with someone else and reach deeper insights than when you’re just reading the case description.
 
-## oAuth flow
-Verder ben ik bezig geweest met het optuigen van de OAUTH flow die doorlopen moet worden om in te kunnen loggen bij Spotify. Dit is nodig om gebruiker specifieke data op te kunnen halen van Spotify. Ik ben begonnen bij een voorbeeld van Spotify zelf waarin zij uitleggen wat er grofweg gebeurt. Daarna hebben we dat getweakt en omgevormd naar wat wij nodig hebben.
+## Meeting the day after
+We promised to meet up again with Joost at the end of the day to look at the debriefing together. This way we had time during the day to research where possible challenges may arise. Based on those findings we adjusted the debriefing a bit and talked with Joost.
 
-## Meeting Joost
-Vandaag hadden we aan het einde van de dag met Joost afgesproken om de debriefing door te nemen. Zo hadden wij nog even tijd om wat dingen te onderzoeken om te kijken waar mogelijke knelpunten, uitdagingen liggen. Op basis daarvan hebben we de debriefing nog even kort aangepast.
+I learned that it is important to also write down things that are outside the scope of our project. But then again, there’s a ton of things we won’t be able to do within the 5 weeks. So we made a small list of things we know we’re definitely can’t do. Not to be rude, but to protect us and general expectations.
 
-Toen hebben we de debriefing doorgesproken met Joost en nog wat vragen gesteld. Het is bij een debriefing belangrijk om ook aan te geven wat we vooral niet doen. Niet om bot over te komen, maar om aan te geven dat wij ons daar niet mee bezig gaan of kunnen houden de aankomende 5 weken. Het is lastig om te bedenken wat we allemaal niet gaan doen. Er zijn zo gigantisch veel dingen zijn die buiten de scope vallen van dit project nu, dat het moeilijk is om te beslissen wat handig voor Joost is om te lezen. Daarom hebben we ervoor gekozen om wat punten op te schrijven die wel met dit project tee
+## Spotify oAuth
 
-#### Design review
-#### Code review
+Besides that I immediately dove into the Spotify oAuth process that we need to implement to be able to use certain Spotify services. I first started of with a basic example Spotify provides themselves and later on I tweaked it and implemented it to fit our needs. I get it, and I tried to visualise it with sketches to better understand it myself. But it’s still a little magical since you don’t really know what happens on their side. But I understand the basic flow. ( and later on it got more and more familiar).
+
+## Spotify API
+With the Spotify API we can retrieve all sorts of user specific data and tracks, artists and additional data as well. You could say it’s build up in authorisation scopes. For a Spotify user to be able to request certain data, you need to give Spotify permission with a certain scope that overhauls that data. 
+
+Let me explain it like this, for me to only retrieve my account data like username, mail, etc. I need a scope of ```user-read-private```. This then means I can retrieve (read-only) data which contains subscription information. But I can’t just get the last 100 liked songs of my account, I need to add another scope for that. 
+
+We use the following scopes: 
+
+* ```User-read-private (subscription info)```
+* ```User-read-email```
+* ```Streaming```
+* ```User-library-read```
+* ```User-read-playback-state (for getting the playback-state)```
+* ```User-modify-playback-state (playing songs for instance)```
+
+More on authorisation scopes can be found over here: https://developer.spotify.com/documentation/general/guides/scopes/#user-top-read
+
+## Spotify SDK (beta)
+
+Setting things up 
+Experimenting with events and the list-items
+Basic list was there, we can retrieve data 
+
+
 
 
 #### Week 2
