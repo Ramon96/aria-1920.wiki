@@ -19,7 +19,6 @@ We promised to meet up again with Joost at the end of the day to look at the deb
 I learned that it is important to also write down things that are outside the scope of our project. But then again, there’s a ton of things we won’t be able to do within the 5 weeks. So we made a small list of things we know we’re definitely can’t do. Not to be rude, but to protect us and general expectations.
 
 ## Spotify oAuth
-
 Besides that I immediately dove into the Spotify oAuth process that we need to implement to be able to use certain Spotify services. I first started of with a basic example Spotify provides themselves and later on I tweaked it and implemented it to fit our needs. I get it, and I tried to visualise it with sketches to better understand it myself. But it’s still a little magical since you don’t really know what happens on their side. But I understand the basic flow. ( and later on it got more and more familiar).
 
 ## Spotify API
@@ -74,6 +73,7 @@ When we pair program, someone would watch along on the other’s screen or even 
 
 #### Week 3
 ### What I did
+Getting along better with Nuxt
 ### How that went
 ### Feedback
 #### Design review
