@@ -66,6 +66,12 @@ So with these challenges I went to Joost. Joost was clear, if our codebase is so
 
 So we went for Nuxt. So the last two days of the week we rearranged everything and got Nuxt setup. That was hard. Very hard at first. It was totally different, different architecture, opinionated, a state manager came into play, serverMiddleware came into play, SSR and CS operations blew our minds again although we thought we had it covered by now. Nuxt does magical things and it took a long time to get a good understanding of deeper concepts Nuxt covers. Even thought we did tutorials, we read documentation, Nuxt docs, Vue docs, etc. etc. Still the automatic code splitting and what is handled where was quite unnatural at first.
 
+## Pair programming
+Ramon got feedback from Joost that we should try out pair-programming. We were already calling all day long as if we sat across the table. And we found out stuff together sometimes. But actual pair programming (and then remote) was something we could learn a lot from. So from then on we did that a lot. A lot of pair programming with heavy complex things and strategic approaches, and then sometimes working apart while calling and then do stand-ups, evaluations, update issues etc. to get up to date of each other’s findings and progess. This way we learned a lot from each other. Even more than we already did.
+
+When we pair program, someone would watch along on the other’s screen or even take it over often with Teamviewer. We would explore topics, challenges and solutions together and it was very nice because if I was looking along with Ramon and we need to figure something out, I switched to my laptop and searched along with him or explored another issue ahead so we could come together and save time and learn together. 
+
+
 #### Week 3
 ### What I did
 ### How that went
@@ -77,6 +83,10 @@ So we went for Nuxt. So the last two days of the week we rearranged everything a
 ### What I did
 ### How that went
 ### Feedback
+
+### Next level pair programming 
+
+
 #### Design review
 #### Code review
 
