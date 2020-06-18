@@ -48,11 +48,23 @@ Basic list was there, we can retrieve data
 
 
 #### Week 2
-### What I did
-### How that went
-### Feedback
-#### Design review
-#### Code review
+## Started off with meeting Joost (dinsdag?)
+Meeting Vasilis, ging goed, maar visueel even een slag slaan voor gesprek Joost 
+Hebben we gedaan, we installed font-awesome for vue to have easy and consistent acces to a large set of icons. Especially brand icons like Spotify. 
+Ramon did some quality control over the styling of elements. Made color function which can be globally used, super cool while I was refactoring the HBS templates and styling minor things in between before we met Joost again.
+
+## Feedback Code & design reviews
+When I met up with Joost and others, I found out others were still really busy with concepting and setting things up. That’s not good or bad, we have very different cases. But we already had a solid code base up and running, live environment and busy with prototyping something. 
+
+Spotify API logic, persisting the token in the url and then hackily get it again from the URL to use it for the API and the SDK, waiting for the SDK playtrack to be ready etc. was pretty heavy. Maybe I wanted to explore it too fast. Code became a little messy quickly.
+
+The problem was that very quickly the codebase became a little hard to follow. Things worked out fine, but this was only the beginning and we had a lot of API calls and different sources of data ahead of us. It would come to a point where it’s hard to organise communication, states, dynamic data and keeping that all on track together.
+
+We need to do something about it now and look ahead of how we’re gonna manage all those different things. Also the SDK requires a lot of client-side interactivity, which is nice, we want that to cover a greater, more app-like and Spotify like experience, but with more to come, we better find a solid solution to keep a better overview.
+
+So with these challenges I went to Joost. Joost was clear, if our codebase is so huge and if you need a SPA experience but still a lot of flexibility, better accessibility options than regular SPA’s and better maintainability and code splitting, we could experiment with Nuxt or Next. It was up to us if we went for it or not. But we felt eager to get to know more about it. And after some research, we thought, we can be scared off, we can avoid it because we things it’s too advanced, but we can also full-on dive into it and get to learn some new stuff. Because you have to rise and fall and get back up again to be able to learn something. And we like a challenge, we like to learn. And although somethings went a little over our heads at first and we still don’t got it fully covered, a lot of things start to make sense along the way and even afterwards. You could say afterwards is too late, but better now than never and I have to say, it was a rollercoaster, but we got pretty damn far and I’m really proud of what I learned and what we learned all together.
+
+So we went for Nuxt. So the last two days of the week we rearranged everything and got Nuxt setup. That was hard. Very hard at first. It was totally different, different architecture, opinionated, a state manager came into play, serverMiddleware came into play, SSR and CS operations blew our minds again although we thought we had it covered by now. Nuxt does magical things and it took a long time to get a good understanding of deeper concepts Nuxt covers. Even thought we did tutorials, we read documentation, Nuxt docs, Vue docs, etc. etc. Still the automatic code splitting and what is handled where was quite unnatural at first.
 
 #### Week 3
 ### What I did
