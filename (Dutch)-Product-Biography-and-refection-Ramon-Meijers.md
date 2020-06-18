@@ -177,6 +177,16 @@ Het blijkt dat heroku is geblacklist waardoor de instagram embed niet werkt wann
 
 ## Week 5
 
+Tijdens de laatste week hebben we een hele strakke planning genomen. 
+Tomas en ik hebben alle belangrijkste taken genoteerd en hier issue's van gemaakt.
+Ook hebben we joost deze week zeker elke dag minimaal 5 minuten gesproken.
+
+We gingen de laatste week nog als een speer, we hebben belangrijke bugs uit het programme gevist en zoveel mogelijk styling iteratie's aan gegaan.
+Dan hebben we het wel over kleine tweaks. Pixeltje van de titel er bij ruimte daar eraf padding hier margin daar. Toch zorgen al die kleine beetje's dat het er net iets mooier uitziet en net iets soepeler loopt. We hebben deze week ook ons probleem met instagram opgelost en daar ben ik heel blij mee. De truc zat het hem erin om op een ander domain met php instagram te scrapen (misschien niet helemaal etisch) en dan naar dat domain te fetchen. We hebben nu onze instagram posts en dat was voor ons het belangrijkst. 
+
+Joost is ontzettend blij. Hij zegt dat de uitkomst van het project er precies uitziet zoals hoe hij het voor ogen had. Dat zet bij ons natuurlijk ook een glimlach want we hebben natuurlijk ontzettend ons best gedaan en maximaal ingezet. Zowel Tomas als ik zijn erg blij met het eindresultaat en hebben verschikkelijk veel geleerd. 
+
+Doordaat we al onze planning op github hadden was alleen een beetje bij elkaar. We konden snel door onze issue's heen vliegen het was voor ons altijd duidelijk waar we aan konden werken. 
 
 
 
