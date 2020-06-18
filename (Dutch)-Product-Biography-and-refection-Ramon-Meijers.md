@@ -188,6 +188,7 @@ Joost is ontzettend blij. Hij zegt dat de uitkomst van het project er precies ui
 
 Doordaat we al onze planning op github hadden was alleen een beetje bij elkaar. We konden snel door onze issue's heen vliegen het was voor ons altijd duidelijk waar we aan konden werken. 
 
+# Leerdoelen en reflectie
 
 
 | _Course_         | _Learning goal_ | _Reflection_ |
