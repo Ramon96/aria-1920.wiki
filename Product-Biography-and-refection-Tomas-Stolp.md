@@ -7,7 +7,7 @@
 We started of with the Kick-off of the project with Joost, Vasilis and of course my partner in crime Ramon.
 We thought initially that we had a general kick-off with everyone and then in the afternoon room for a meeting with the project-leader, Joost. That's why we had a meeting arranged at 13:00. But this wasn't the case. But it didn't really matter, this way we had some time to prepare and then we did the meeting anyway.
 
-During the briefing everything went quite fast. Joost
+During the briefing everything went quite fast. Joost 
 
 Tijdens de debriefing ging alles vrij vlot. Joost begon te vertellen over het Aria project en de betrokkenen. Een gave uitdagende opdracht voor ons. En mochten we tijd overhouden is het makkelijk om iets te verzinnen waar wij ons op vast kunnen bijten. Omdat het project en wat erbij komt kijken oneindig uitbreidbaar is.
 
