@@ -148,7 +148,7 @@ Ik heb me deze week bezig gehouden om de Api's dynamisch samen te laten werken e
 In nuxt kan je componenten "Watchen", componenten zien in nuxt namelijk zelf dat er een verandering plaats heeft gevonden en geeft dan een zeintje aan het component. 
 
 Dat zie er zo'n beetje zo uit:
-`
+```javascript
   watch: {
     ythandle: function(newHandle, oldHandle){
       this.getVideoIds();
@@ -163,7 +163,7 @@ Dat zie er zo'n beetje zo uit:
       this.getVideoIds();
     }
   }
-`
+```
 
 Er moet nog wel gekeken worden dat als een handle niet aanwezig is (De artiest maakt bijvoorbeeld geen gebruik van Instagram) Dat de component uit de vieuw word gehaald.
 
