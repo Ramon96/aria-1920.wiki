@@ -1,5 +1,3 @@
-# Logboek van Ramon Meijers
-
 ## Week 1
 
 ### Opzet van een goede samenwerking
