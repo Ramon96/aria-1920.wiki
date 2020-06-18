@@ -3,7 +3,7 @@
 ## Process
 
 #### Week 1
-## Maandag 18 mei
+## Briefing and debriefing
 We started of with the Kick-off of the project with Joost, Vasilis and of course my partner in crime Ramon.
 We thought initially that we had a general kick-off with everyone and then in the afternoon room for a meeting with the project-leader, Joost. That's why we had a meeting arranged at 13:00. But this wasn't the case. But it didn't really matter, this way we had some time to prepare and then we did the meeting anyway.
 
@@ -13,18 +13,17 @@ Tijdens de debriefing ging alles vrij vlot. Joost begon te vertellen over het Ar
 
 Na het gesprek hebben wij gelijk een debriefing geschreven op basis van de briefing van Joost met een oog naar de opdrachtomschrijving zelf. Wat opvalt, maar niet gek is, is dat de opdrachtomschrijving zoals wij die lazen, een stuk duidelijker werd naarmate het gesprek vorderde. Als je iemand spreekt kun je veel beter achterhalen wat iemand precies bedoelt en verder vragen natuurlijk.
 
-## Dinsdag 19 mei
-Vandaag hadden we aan het einde van de dag met Joost afgesproken om de debriefing door te nemen. Zo hadden wij nog even tijd om wat dingen te onderzoeken om te kijken waar mogelijke knelpunten, uitdagingen liggen. Op basis daarvan hebben we de debriefing nog even kort aangepast.
-
+## oAuth flow
 Verder ben ik bezig geweest met het optuigen van de OAUTH flow die doorlopen moet worden om in te kunnen loggen bij Spotify. Dit is nodig om gebruiker specifieke data op te kunnen halen van Spotify. Ik ben begonnen bij een voorbeeld van Spotify zelf waarin zij uitleggen wat er grofweg gebeurt. Daarna hebben we dat getweakt en omgevormd naar wat wij nodig hebben.
+
+## Meeting Joost
+Vandaag hadden we aan het einde van de dag met Joost afgesproken om de debriefing door te nemen. Zo hadden wij nog even tijd om wat dingen te onderzoeken om te kijken waar mogelijke knelpunten, uitdagingen liggen. Op basis daarvan hebben we de debriefing nog even kort aangepast.
 
 Toen hebben we de debriefing doorgesproken met Joost en nog wat vragen gesteld. Het is bij een debriefing belangrijk om ook aan te geven wat we vooral niet doen. Niet om bot over te komen, maar om aan te geven dat wij ons daar niet mee bezig gaan of kunnen houden de aankomende 5 weken. Het is lastig om te bedenken wat we allemaal niet gaan doen. Er zijn zo gigantisch veel dingen zijn die buiten de scope vallen van dit project nu, dat het moeilijk is om te beslissen wat handig voor Joost is om te lezen. Daarom hebben we ervoor gekozen om wat punten op te schrijven die wel met dit project tee
 
-### What I did
-### How that went
-### Feedback
 #### Design review
 #### Code review
+
 
 #### Week 2
 ### What I did
