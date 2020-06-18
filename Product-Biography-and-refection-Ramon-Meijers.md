@@ -141,11 +141,39 @@ Dit was de leukste week van het project. Waarom? Tomas en ik zijn samen gekomen,
 
 ![fun](https://media2.giphy.com/media/3o85xjSETVG3OpPyx2/giphy.gif)
 
- Ik heb me deze week bezig gehouden om de Api's dynamisch samen te laten werken en om ze eruit te laten zien zoals ze ontworpen zijn. Ook heb ik ervoor gezorgd dat als het nummer veranderd dat de componenten updaten.
+Ik heb me deze week bezig gehouden om de Api's dynamisch samen te laten werken en om ze eruit te laten zien zoals ze ontworpen zijn. Ook heb ik ervoor gezorgd dat als het nummer veranderd dat de componenten updaten.
+
+![navigating app](https://github.com/Ramon96/aria-1920/blob/master/docs/images/Playing%20-%20Enter%20Sandman.gif)
+
+In nuxt kan je componenten "Watchen", componenten zien in nuxt namelijk zelf dat er een verandering plaats heeft gevonden en geeft dan een zeintje aan het component. 
+
+Dat zie er zo'n beetje zo uit:
+`
+  watch: {
+    ythandle: function(newHandle, oldHandle){
+      this.getVideoIds();
+    }, deep: true
+  },
+  methods: {
+    async getVideoIds() {
+      const videos = await this.$axios.get(`/api/youtube/data/${this.ythandle}`);
+      this.ids = videos.data;
+    },
+    init() {
+      this.getVideoIds();
+    }
+  }
+`
 
 Er moet nog wel gekeken worden dat als een handle niet aanwezig is (De artiest maakt bijvoorbeeld geen gebruik van Instagram) Dat de component uit de vieuw word gehaald.
 
-Ook blijkt dat heroku is geblacklist waardoor de instagram embed niet werkt wanneer hij gedeployed is. Hier baalde ik ontzetten van en heeft me flink in een slechte bui gezet.
+Ook hebben ik voor een lastige keuze gestaan.
+We hebben een slider nodig, gaan we deze nou helemaal zelf bouwen of gaan we er een gebruiken die al gemaakt is.
+Ik heb ervoor gekozen om een slider binnen te halen genaamd swiper. 
+De rede hiervoor is omdat hij niet alleen makkelijk te configureren is, maar hij ook meteen mobiele support heeft (en accesebility als het goed is)
+Als de klant dan wijzigingen aan de slider wil zien dan hoeven we teminste niet al te veel werk uit het raam te gooien en kunnen we makkelijk wensen tweaken/schrappen.
+
+Het blijkt dat heroku is geblacklist waardoor de instagram embed niet werkt wanneer hij gedeployed is. Hier baalde ik ontzetten van en heeft me flink in een slechte bui gezet. Volgende week is een nieuwe week dus ook weer een schone start.
 
 ## Week 5
 
