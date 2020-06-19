@@ -202,7 +202,85 @@ Because we loop over that data with the Track component, that data change is det
 
 
 #### Week 4
-### Next level pair programming 
+This week I did a lot of refactoring work. For instance the SDK player logic where the selected track is actually playing should be in a place where you can use it across pages. It was hard to find something like that on the WEB or some sort of tip or help, because the SDK itself is pretty new. So after a long time of research, I thought to myself, I think I have a soltution. I didn't have much research to back it up, but now it was time to just try it out. 
+
+I figured I could put the player component inside the default layout of nuxt along-side the nuxt application component. This way it gets introduced to all the pages which use the default layout. The challenge however was the way the player component should now communicate with the other components. 
+
+Long story short, I got introduced further into the Vuex store and when you click on a track component now the currently playing song gets updated and the player component is listening to that store change.
+
+From the search page if you click on a track, this is the line that commits the new state to the store:
+
+```javascript
+   this.$store.dispatch('player/updateTrack', value)
+```
+
+Then in a store file, I handled it like this:
+
+```javascript
+export const actions = {
+............................................
+
+ updateTrack: ({ commit, state }, currentlyPlaying) => {
+        commit('setPlayingTrack', currentlyPlaying)
+    },
+```
+
+The action pushes the state change and triggers a mutation to the state 
+
+```javascript
+export const mutations = { 
+    setPlayingTrack(state, currentlyPlaying){
+        state.currentlyPlaying = currentlyPlaying;
+    },
+```
+
+And the state gets updated, this is the initial state:
+
+```
+export const state = ( )=> ({
+    currentlyPlaying: {},
+    isToggled: ''
+});
+```
+##### Next level pair programming
+This week Ramon and I decided to actually meetup in real-life. That was a lot of fun mainly! It was quite relaxed and I really good for the colaboration as well. We sat across the table and we helped each other out.
+
+#### News API
+Ramon and I got the newsAPI up and running the week before. But now we loaded in all the posts with a max of 20. That's too much at once. 
+
+So we should disclose them differently.
+
+Pagination would have been a next step and I got an idea about that covered, but we didn't quite came there and the idea worked now and we had other important stuff to focus on as well.
+
+```javascript
+    loadMore () {
+      // console.log(this.loadedArticles)
+
+      const postOffset = this.articles.length
+          this.articles = this.loadedArticles.filter((article, i) => i < postOffset + this.offset)
+      if(this.loadedArticles.length > this.articles.length){
+        console.log(this.articles)
+      }else{
+         this.showLoadMorebtn = false
+      }
+    },
+```
+
+
+Then the data within the app had the wrong format. We know that Javascript and dates can be a pain. So I used MomentJS to format the dates:
+
+```javascript
+   formatDates (articles) {
+      return articles.map(article =>{
+        return {
+          ...article,
+          formatedDate: moment(article.publishedAt).format('DD MMM. YYYY').toUpperCase()
+        }
+      })
+    }
+```
+
+##### 
 
 
 #### Design review
