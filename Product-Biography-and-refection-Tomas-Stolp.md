@@ -149,8 +149,55 @@ There's an input event on the the field which triggers the components getTracks 
 
 Now how to get the search results back up to the parent? 
 I learned that you can emit data and states back to the parent and then listen for that emit in the parent.
+Right now it emits the getTracks event with the tracks we got from the server.
 
-- Debounce geprobeert on input, maar ging niet lekker, kan nog gefixt worden
+The /api/spotify/search/ endpoint does the following:
+
+```javascript
+  router.get('/spotify/search/', async (req, res) => {
+    try {
+      const access_token = await getAccessToken()
+      const response = await axios.get(
+        `${spotifyBaseUrl}search?query=${req.query.track}&type=track`,
+        {
+          headers: {
+            withCredentials: true,
+            Authorization: `${access_token}`
+          }
+        }
+      )
+      const { data } = response
+ 
+      res.send({
+        data
+      })
+    } catch (err) {
+      console.error(err)
+      res.send({ error: err.message })
+    }
+  })
+```
+
+This gets the term the user inputs. The data gets fetched from the Spotify API and then it gets send back and we pick it up on the client again.
+
+```javascript
+```javascript
+   onSearch (value) {
+      // console.log(value)
+      this.tracks = value
+    },
+```
+```
+
+Because the data is then emited to an event, the parent picks that up and asigns the track data there.
+
+```javascript
+<ul v-if="tracks.length" id="track-list" @getPlaying="getTrack">
+   <Track v-for="track in tracks" :key="track.id" :track="track" @click.native="getTrack(track)" />
+</ul>
+```
+Because we loop over that data with the Track component, that data change is detected and the DOM gets updated.
+
 
 #### Week 4
 ### Next level pair programming 
