@@ -101,12 +101,10 @@ Styling rechtrekken en instagram aan de praat krijgen met php
 
 
 ## Learning goals and reflection
-| _Course_         | _Learning goal_ | _Reflection_ |
-|:----------------:|---------------|-------------------------------------|
-
-| **CSS to the rescue**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just used plain CSS because it was about a better understanding on CSS itself, not precompilers like Sass or Lesss. It was also only one big file targeted on multiple pages. During this project, we got to work with scoped styles. These can seem easy, but can get really complex. Especially when you started of with some sass files with page styling and everything else and now you have to work component based. I've learned that since the project architecture is really different, you also have to think different with CSS. It feels weird to repeat yourself sometimes and that it's inline, but it's faster and it was nice to experience another way of implementing CSS. Global styles can be defined as well though to keep it a bit more dry.|
-
-| **WAFS **  | _How to deliver a SPA experience while keeping _ | Nuxt has two modes, SPA and Universal. Nuxt |
+| _Course_               | _Learning goal_ | _Reflection_ |
+|:----------------------:|-----------------|-------------------------------------|
+| **CSS to the rescue**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just used plain CSS because it was about a better understanding on CSS itself, not precompilers like Sass or Lesss. It was also only one big file targeted on multiple pages. During this project, we got to work with scoped styles. These can seem easy, but can get really complex. Especially when you started of with some sass files with page styling and everything else and now you have to work component based. I've learned that since the project architecture is really different, you also have to think different with CSS. It feels weird to repeat yourself sometimes and that it's inline, but it's faster and it was nice to experience another way of implementing CSS. Global styles can be defined as well though to keep it a bit more dry.
+| **WAFS**  | _How to deliver a SPA experience while keeping accesibility and SEO high_ | At first we used HBS to render things on the server. Then we also had to render things on the client. I didn't have experience with the using a mix a both this much. So what I did at first was making HBS templates which needed to be on SSR and then parts that needed to be filled in on the client were escaped HBS expressions. In the end when we started to use Nuxt however it became a little different. Nuxt has two modes, SPA and Universal. We went for Universal because otherwise it kinda misses the concept of Nuxt after all. Which is more flexibility 
 | **PWA**  | _How to improve page loads and perceived performance_ | One of the many cool things I've discovered while using Nuxt is that you could define an regular link
 
 
