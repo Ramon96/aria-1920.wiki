@@ -103,24 +103,28 @@ Styling rechtrekken en instagram aan de praat krijgen met php
 ## Learning goals and reflection
 | _Course_         | _Learning goal_ | _Reflection_ |
 |:----------------:|---------------|-------------------------------------|
-| **Web-app from scratch**  | _checking how_ | During CSS to the rescue I just plain CSS.
-| **CSS to the rescue**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just used plain CSS because it was about a better understanding on CSS itself, not precompilers like Sass or Lesss. It was also only one big file targeted on multiple pages. During this project, we got to work with scoped styles. These can seem easy, but can get really complex. Especially when you started of with some sass files with page styling and everything else and now you have to work component based. I've learned that since the project architecture is really different, you also have to think different with CSS. It feels weird to repeat yourself sometimes and that it's inline, but it's faster and it was nice to experience another way of implementing CSS. Global styles can be defined as well though to keep it a bit more dry.
 
-| **WAFS **  | _You understand the broader scope of CSS_ | During CSS to the rescue I just plain CSS.
+| **CSS to the rescue**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just used plain CSS because it was about a better understanding on CSS itself, not precompilers like Sass or Lesss. It was also only one big file targeted on multiple pages. During this project, we got to work with scoped styles. These can seem easy, but can get really complex. Especially when you started of with some sass files with page styling and everything else and now you have to work component based. I've learned that since the project architecture is really different, you also have to think different with CSS. It feels weird to repeat yourself sometimes and that it's inline, but it's faster and it was nice to experience another way of implementing CSS. Global styles can be defined as well though to keep it a bit more dry.|
 
-| **PWA**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just plain CSS.
-| **PWA**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just plain CSS.
+| **WAFS **  | _How to deliver a SPA experience while keeping _ | Nuxt has two modes, SPA and Universal. Nuxt |
+| **PWA**  | _How to improve page loads and perceived performance_ | One of the many cool things I've discovered while using Nuxt is that you could define an regular link
 
-| **BT**  | _You understand the broader scope of CSS_ | Experien
 
-| **Web Design**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just plain CSS.
 
 ## Other learning goals and reflection
 
 | _Learning goal_               | _Reflection_ |
 |:---------------------:|---------------|
-| **Learning to improve my workflow and organise code.**  | Especci
+| **Learning to work more clean and more consistent**  | Ramon setup Eslint which can be a pain in the ass sometimes because it was quite strict at first. But after a while , branches, commit per fix
+
+| **Working together remotely**  | Eslint, branches, commit per fix
+| **Leren netter en meer georganiseerd werken**  | Eslint, branches, commit per fix
 
 
+- Kennis delen, hoe we samen sterker staan als we beiden iets verkennen en dan weer terug bij elkaar komen om het elkaar te leren
+- Geleerd dat er geen perfecte weg is, geen perfecte tech stack is, het komt allemaal neer op keuzes voor op dat moment en als je dan in de buurt komt van een goed product, mag je blij zijn
+- Geleerd dat Iteratief werken prettig is. Dit is
+- Nogmaals leren dat als je niet iets nieuws probeert, je er nooit achterkomt hoe het uitpakt en je nooit uit je comfortzone komt. Nu hebben we super veel nieuwe dingen geleerd
+- Geleerd dat je veel speling nodig hebt voor losse eindjes, documentatie, overige zaken en dat je daar goed op moet letten en jezelf moet beschermen. Ook als je super lekker bezig bent, je moet op een goed moment toch afronden en de scope van het project bewaken
 
 ## Conclusion
