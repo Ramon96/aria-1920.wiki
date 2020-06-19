@@ -193,9 +193,12 @@ Doordaat we al onze planning op github hadden was alleen een beetje bij elkaar. 
 
 | _Course_         | _Learning goal_ | _Reflection_ |
 |:----------------:|---------------|-------------------------------------|
-| **Web-app from scratch**  | _checking how_ | During CSS to the rescue I just plain CSS.
-| **CSS to the rescue**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just plain CSS.
-| **CSS to the rescue**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just plain CSS.
+| **Web-app from scratch**  | _Hoe onderhoudt je meerdere API's op een pagina_ | We hebben veel naar api's gekeken. We onderhouden onze api's momenteel door een api folder. We kunnen dan een route aanleggen naar onze api en vanaf daar onze informatie binnen halen. We zouden dit nog verder kunnen enhancen door Graphql te gebruiken. Dan kunnen wij query's aanleggen om overzichterlijker met onze api te communiceren. 
+| **CSS to the rescue**  | _Hoe kan je ervoor zorgen dat je team dezelfde style toepast als jij_ | Dit hebben wij opgelost doormiddel van SCSS. In het hoofd bestand van ons project hebben wij SCSS functie's kunnen maken. Onz team kan dan ipv met de hand kleur codes te moeten te typen zeggen dat hij gewoon de belangrijkste kleur wilt. of een class op een element zetten die al van te voren gestyled is. op die manier lijkt de app door de hele applicatie alsof het door dezelfde persoon opgemaakt is.
+| **Progressive web apps**  | _Hoe zorg je ervoor dat je content op de server html inlaadt in plaats van pure javascript_ |Door Nuxt te gebruiken krijgt de server in plaats van pure javascript HTML aangeleverd. Dit zorgt ervoor dat de SEO een gigantische boost krijgt. De app is volgends nuxt ook meer progressive.
+| **Browser technologies**  | _Wat kan je doen als iets niet helemaal werkt voor specifieke browsers maar je wel de functinaliteit wilt gebruiken_ | Dit klinkt misschien als een simpele oplossing maar met een @supports tag kan je behoorlijk ver komen. We kwamen oplossingen tegen die alleen in chrome ondersteund werden maar wel ideaal in onze applicatie was. bijvoorbeeld het afsnijden van text na 2 zinnen. Zo hebben wij de keuze gemaakt om de app in chrome zo prachtig mogelijk te maken, en alles wat geen chrome is zo **bruikbaar** mogelijk. 
+| **Real time web**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just plain CSS.
+| **Webdesign**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just plain CSS.
 
 ## Other learning goals and reflection
 
