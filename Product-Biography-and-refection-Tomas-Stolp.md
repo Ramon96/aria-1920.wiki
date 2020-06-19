@@ -105,7 +105,7 @@ Code snippet how we search and how a debounce should have been in place, but in 
 Joost rather wanted to be able to search for songs instead of an overview of the last saved songs.
 So I started with implementing that but before I started, I had to make a sketch to understand how the flow of data would possibly occur.
 
-![sib-communication](https://github.com/Ramon96/aria-1920/blob/master/docs/images/com.jpeg)
+![sib-communication](https://github.com/Ramon96/aria-1920/blob/master/docs/images/com-sibling%20-comp.jpeg)
 
 
 ```javascript
