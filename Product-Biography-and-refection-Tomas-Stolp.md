@@ -181,12 +181,10 @@ The /api/spotify/search/ endpoint does the following:
 This gets the term the user inputs. The data gets fetched from the Spotify API and then it gets send back and we pick it up on the client again.
 
 ```javascript
-```javascript
    onSearch (value) {
       // console.log(value)
       this.tracks = value
     },
-```
 ```
 
 Because the data is then emited to an event, the parent picks that up and asigns the track data there.
