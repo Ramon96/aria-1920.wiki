@@ -108,9 +108,7 @@ Styling rechtrekken en instagram aan de praat krijgen met php
 
 | **PWA**  | _How to improve page loads and perceived performance_ | One of the many cool things I've discovered while using Nuxt is ```<nuxt-link to="">```. Nuxt is magical and very smart. In the begining I didn't know the exact difference between a regular link or a nuxt link. Later on it became all more clear. A cool thing about a nuxt-link is that if it comes into the viewport, Nuxt can prefetch the content of the route. That means that the moment the link is visible, it can get the page where it leads to and make it ready. And with the asyncData method you can do requests to the server before the creation of components etc. 
 
-| **RTW**  | _How to manage lot of data and keep realtime and non-realtime data more in sync_ | I've learned to use Sockets, but what to do when you can't use sockets because a platform you interact with doesn't support it? And how to manage states while your app communicates with so many resources?
-
-
+| **RTW**  | _How to manage lot of data and keep realtime and non-realtime data more in sync_ | I've learned to use Sockets, but what to do when you can't use sockets because a platform you interact with doesn't support it? And how to manage states while your app communicates with so many resources? I've learned that keeping track of the Spotify playtrack is a challenge, but a bigger challenge is to do it two ways (and even more later). With that I mean: you can put on a song within the app, but you can also put on a song on Spotify somewhere else when it's connected to Aria and then Aria should update it's state and all the content.
 
 ## Other learning goals and reflection
 
