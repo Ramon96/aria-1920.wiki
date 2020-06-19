@@ -114,16 +114,18 @@ Styling rechtrekken en instagram aan de praat krijgen met php
 
 | _Learning goal_               | _Reflection_ |
 |:---------------------:|---------------|
-| **Learning to work more clean and more consistent**  | Ramon setup Eslint which can be a pain in the ass sometimes because it was quite strict at first. But after a while , branches, commit per fix
+| **Learning to work more clean and more consistent**  | Ramon setup Eslint which can be a pain in the ass sometimes because it was quite strict at first. But after a while I learned to see and use it more like a tool instead of a police officer punishing me. Also working in branches and working with milestones helps a lot by keeping overview on the project. Althoug I have to say in the end I commited less often out of a bad habbit. But it definitely changed my workflow and I'll keep on working on it.
 
-| **Working together remotely**  | Eslint, branches, commit per fix
-| **Leren netter en meer georganiseerd werken**  | Eslint, branches, commit per fix
+| **Working together remotely**  | Working remotely felt very unnatural at first. But we nailed it. We got the tip of Joost to do more actual pair programming. So not just calling all day with each other, but to take over each other's screens and to conquer challenges together. We rock it now and I think there's a lot personal growth in there because I've experienced different times where it was really hard to focus at home, or where communication or the overview on the project and or contributers doesn't go the way you would want.
 
+## Other
+* Learned that there is now perfect way, no perfect tech stack. It's all down to the choices you make that moment and if you come close to a good product or prototype you can be glad and proud. You can always keep on improving, but for now this is it and Joost is happy, we learned a lot, we are happy.
 
-- Kennis delen, hoe we samen sterker staan als we beiden iets verkennen en dan weer terug bij elkaar komen om het elkaar te leren
-- Geleerd dat er geen perfecte weg is, geen perfecte tech stack is, het komt allemaal neer op keuzes voor op dat moment en als je dan in de buurt komt van een goed product, mag je blij zijn
-- Geleerd dat Iteratief werken prettig is. Dit is
-- Nogmaals leren dat als je niet iets nieuws probeert, je er nooit achterkomt hoe het uitpakt en je nooit uit je comfortzone komt. Nu hebben we super veel nieuwe dingen geleerd
+* Learned that working in sprints and involving the client at least once a week saves a lot of stress. Also learned that tweaking the design details with the presence of the client is good because this saves a lot of time and everyone involved sees direct changes.
+
+* Learned again that if you don't take on the challenge of learning something new, you'll never find out how it's gonna work out and you won't get out of your comfort-zone. I think we had a long way to go by learning Nuxt and all the complexity that came along, but we did it. We didn't conquer Nuxt entirely, but we have a good idea now. And now we saw the other side of the spectrum from using frameworks or not at all. 
+
+* Learned that you need to protect yourself and make a lot of time for documentation and other bussiness. Because changes and improvements will keep on coming anyway. Even though me myself sees a lot of improvements and features we could've made, it's good to let go and 
 - Geleerd dat je veel speling nodig hebt voor losse eindjes, documentatie, overige zaken en dat je daar goed op moet letten en jezelf moet beschermen. Ook als je super lekker bezig bent, je moet op een goed moment toch afronden en de scope van het project bewaken
 
 ## Conclusion
