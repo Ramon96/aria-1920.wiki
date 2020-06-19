@@ -79,6 +79,7 @@ Janno suggested some generic data functions, and aside from that he said that we
 So I made sketches to keep an overview and to sketch out how I see the architecture in front of me. That was very usefull.
 
 ![overview sketch](https://github.com/Ramon96/aria-1920/blob/master/docs/images/overview-architecture.jpeg)
+![overview with other APIS](https://github.com/Ramon96/aria-1920/blob/master/docs/images/com.jpeg)
 
 I setup serverMiddleware for the Spotify flow, so then I suggested putting the serverMiddleware modules in their according folders to seperate that logic and keep it tidy. We did that the same with the components and that worked out really well.
 
