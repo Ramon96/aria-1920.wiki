@@ -72,12 +72,14 @@ When we pair program, someone would watch along on the other’s screen or even 
 
 
 #### Week 3
-### What I did
-Getting along better with Nuxt
-### How that went
+This week Nuxt was setup, but all the communication and external data wasn't there yet. Before we went ahead with that, I talked to Janno about how to best manage all that different data and manage the components in relation to that data.
 
-### Feedback
-#### Code & Design review
+Janno suggested some generic data functions, and aside from that he said that we can't avoid API specific modules because Instagram, Youtube, the newsapi and Spotify are completely different. 
+
+So I made sketches to keep an overview and to sketch out how I see the architecture in front of me. That was very usefull.
+
+I setup serverMiddleware for the Spotify flow, so then I suggested putting the serverMiddleware modules in their according folders to seperate that logic and keep it tidy. We did that the same with the components and that worked out really well.
+
 #### Week 4
 ### What I did
 ### How that went
@@ -105,9 +107,7 @@ Styling rechtrekken en instagram aan de praat krijgen met php
 |:----------------------:|-----------------|-------------------------------------|
 | **CSS to the rescue**  | _You understand the broader scope of CSS_ | During CSS to the rescue I just used plain CSS because it was about a better understanding on CSS itself, not precompilers like Sass or Lesss. It was also only one big file targeted on multiple pages. During this project, we got to work with scoped styles. These can seem easy, but can get really complex. Especially when you started of with some sass files with page styling and everything else and now you have to work component based. I've learned that since the project architecture is really different, you also have to think different with CSS. It feels weird to repeat yourself sometimes and that it's inline, but it's faster and it was nice to experience another way of implementing CSS. Global styles can be defined as well though to keep it a bit more dry.
 | **WAFS**  | _How to deliver a SPA experience while keeping accesibility and SEO high_ | At first we used HBS to render things on the server. Then we also had to render things on the client. I didn't have experience with the using a mix a both this much. So what I did at first was making HBS templates which needed to be on SSR and then parts that needed to be filled in on the client were escaped HBS expressions. In the end when we started to use Nuxt however it became a little different. Nuxt has two modes, SPA and Universal. We went for Universal because otherwise it kinda misses the concept of Nuxt after all. What happens in short is that Nuxt renders content on the server on the first request which is it's core difference between a Nuxt Universal app and a regular SPA where an empty HTML file is send to the browser for the CS JS be loaded, to inject HTML. But that way a split second or a few seconds the website is just an empty HTML. This is bad for SEO. Nuxt renders it on the server and further on requests go to our backend where HTML is parsed and send back. From then on Vue takes over the parsed HTML with data, makes it dynamic, does request to our API Express server and Nuxt renders those snippets SSR and then merges the data change efficiently with the frontend.
-
 | **PWA**  | _How to improve page loads and perceived performance_ | One of the many cool things I've discovered while using Nuxt is ```<nuxt-link to="">```. Nuxt is magical and very smart. In the begining I didn't know the exact difference between a regular link or a nuxt link. Later on it became all more clear. A cool thing about a nuxt-link is that if it comes into the viewport, Nuxt can prefetch the content of the route. That means that the moment the link is visible, it can get the page where it leads to and make it ready. And with the asyncData method you can do requests to the server before the creation of components etc. 
-
 | **RTW**  | _How to manage lot of data and keep realtime and non-realtime data more in sync_ | I've learned to use Sockets, but what to do when you can't use sockets because a platform you interact with doesn't support it? And how to manage states while your app communicates with so many resources? I've learned that keeping track of the Spotify playtrack is a challenge, but a bigger challenge is to do it two ways (and even more later). With that I mean: you can put on a song within the app, but you can also put on a song on Spotify somewhere else when it's connected to Aria and then Aria should update it's state and all the content.
 
 ## Other learning goals and reflection
@@ -125,7 +125,8 @@ Styling rechtrekken en instagram aan de praat krijgen met php
 
 * Learned again that if you don't take on the challenge of learning something new, you'll never find out how it's gonna work out and you won't get out of your comfort-zone. I think we had a long way to go by learning Nuxt and all the complexity that came along, but we did it. We didn't conquer Nuxt entirely, but we have a good idea now. And now we saw the other side of the spectrum from using frameworks or not at all. 
 
-* Learned that you need to protect yourself and make a lot of time for documentation and other bussiness. Because changes and improvements will keep on coming anyway. Even though me myself sees a lot of improvements and features we could've made, it's good to let go and 
-- Geleerd dat je veel speling nodig hebt voor losse eindjes, documentatie, overige zaken en dat je daar goed op moet letten en jezelf moet beschermen. Ook als je super lekker bezig bent, je moet op een goed moment toch afronden en de scope van het project bewaken
+* Learned that you need to protect yourself and make a lot of time for documentation and other bussiness. Because changes and improvements will keep on coming anyway. Even though me myself sees a lot of improvements and features we could've made. It's good to let it go and be clear to the client and to yourself. Everyone benefits from that.
 
-## Conclusion
+## Reflection and conclusion
+
+
