@@ -113,6 +113,42 @@ Code snippet how we search and how a debounce should have been in place, but in 
       </ul>
 ```
 
+Within the SearchField component there's an input field:
+
+```javascript
+<input @focus="focus" id="search" ref="search" type="text" name="search" v-model=trackTerm @input="getTracks" placeholder="Search tracks...">
+```
+
+There's an input event on the the field which triggers the components getTracks method that I made. The method looks like this:
+
+```javascript
+ async getTracks () {
+      const data = await this.$axios.$get(
+            `/api/spotify/search/`,
+           {
+             params:{
+             track: this.trackTerm
+           }
+       })
+
+            if(!data.error){
+            const { 
+                data:{
+                  tracks:{
+                      items
+                  }
+                }
+            } = data;
+
+          
+                // console.log('data', items)
+                this.tracks = items
+                this.$emit('getTracks', this.tracks)
+            }
+```
+
+Now how to get the search results back up to the parent? 
+I learned that you can emit data and states back to the parent and then listen for that emit in the parent.
 
 - Debounce geprobeert on input, maar ging niet lekker, kan nog gefixt worden
 
