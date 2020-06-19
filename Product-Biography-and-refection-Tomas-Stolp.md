@@ -78,6 +78,8 @@ Janno suggested some generic data functions, and aside from that he said that we
 
 So I made sketches to keep an overview and to sketch out how I see the architecture in front of me. That was very usefull.
 
+![overview sketch](https://github.com/Ramon96/aria-1920/blob/master/docs/images/overview-architecture.jpeg)
+
 I setup serverMiddleware for the Spotify flow, so then I suggested putting the serverMiddleware modules in their according folders to seperate that logic and keep it tidy. We did that the same with the components and that worked out really well.
 
 - Redis, uiteindelijk minder mee gedaan, maar valt op z'n plek
@@ -100,10 +102,11 @@ Code snippet how we search and how a debounce should have been in place, but in 
 - Toen gekozen voor sdk logica in default layout en dan via de store met search component communicatie
 - Api express server middleware
 
+Joost rather wanted to be able to search for songs instead of an overview of the last saved songs.
+So I started with implementing that but before I started, I had to make a sketch to understand how the flow of data would possibly occur.
 
-Joost wilde liever dat hij liedjes kon zoeken i.p.v. overzicht van liedjes.
-So I started with implementing that.
-Code snippet how we search and how a debounce should have been in place, but in the end was disabled for testing and because it didn’t quite work the way we wanted it to work
+![sib-communication](https://github.com/Ramon96/aria-1920/blob/master/docs/images/com.jpeg)
+
 
 ```javascript
  <SearchField ref="search" @getTracks="onSearch" />
