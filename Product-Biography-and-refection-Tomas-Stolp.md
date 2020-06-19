@@ -280,17 +280,25 @@ Then the data within the app had the wrong format. We know that Javascript and d
     }
 ```
 
-##### 
-
-
-#### Design review
-#### Code review
-
 #### Week 5 Ending sprint
 
-Aync data kwartje dat viel 
-Bugs eruit halen 
-Elke dag een sprint met Joost
+
+
+### And then I struck me... I understood the asyncData cycle
+It was quite late when I was thinking about it. And yes in the last week. Just randomly, I was thinking, when it all came together. Right now we use the data method to define what we want and then with async methods we get the data within the mounted lifecycle. That means the components get loaded and then the data gets fetched and assigned. Not really perfomant and nice. But we didn't really know better and trust me, I tried to find out. 
+
+Maybe it is because everything was new and then it just takes some time to see the bigger picture. I really invested a lot of time it reading docs, fora, tutorials etc. But some things just didn't make really sense yet. Until I was thinking about ```javascript <nuxt-link> ``` and the way it can prefetch the page you're the link leads to when the nuxt-link is within the viewport. 
+
+I was testing it and I saw the page, but the content wasn't really there yet. Only a gradient background. Well weird, why prefetch it then? Because we should've gather the data within the asyncData method. Because that actually gets SSR before the components and everything even exist. 
+
+If you enter a page directly the first time you enter it again and the asyncData method is defined, the data and the logic within there gets handled on the server and send back to the client.
+
+If however you enter that page via a link, the request is taking place in the client but to our server which does the same actions, sends back the parsed HTML snippet and gets merged with the current state.
+
+This is something I tried to fix in the end, but with two days left we had more to focuss on like bugs, styling details and documentation.
+
+
+### Instagram 
 Styling rechtrekken en instagram aan de praat krijgen met php
 
 
