@@ -210,7 +210,7 @@ Doordaat we al onze planning op github hadden was alleen een beetje bij elkaar. 
 
 # Reflectie
 
-![reflection](https://giphy.com/gifs/1yTgjxf7VFuyblxmDe/html5)
+![reflection](https://media.giphy.com/media/1yTgjxf7VFuyblxmDe/giphy.gif)
 
 Ik heb deze 5 weken onzettend veel geleerd en ik zou zeggen dat ik op alle vlakken wel gegroeid ben. Ik heb geleerd hoe je effectief moet samen werken. Ook heb ik iets beter geleerd hoe je met een opdrachtgever moet omgaan. Ik heb gemerkt dat een opdrachtgever vol met inspiratie en ideeen zit. Ik denk dat ik in het vervolg moet leren om dat een beetje afteremmen. Op een goed moment kwamen er berichtjes van kun je dat een pixeltje groter maken en dit een pixeltje kleiner. Ik vind dit helemaal niet erg en ik vind het leuk om de klant blij te maken, maar aan de andere kant kan ik het ook wel voor me zien dat dit behoorlijk uit de hand zou kunnen lopen. 
 
