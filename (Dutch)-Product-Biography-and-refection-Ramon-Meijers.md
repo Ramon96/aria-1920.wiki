@@ -213,3 +213,8 @@ Ik heb deze 5 weken onzettend veel geleerd en ik zou zeggen dat ik op alle vlakk
 
 In een framework als Nuxt werken was me ook wel een ervaring, IK vind het lang niet even makelijk om te zien wat voor magie Nuxt allemaal voor mij aan het doen is. Soms is het namelijk een beetje hocus pocus. Maar aan de andere kant kan ik er ook wel weer de power van inzien, op het moment dat het kwartje bij tomas en ik begon te vallen kwam er wel een flinke vaart inzitten. De volgende keer dat Tomas en ik met Nuxt aan het werk moeten zal die vaart er ongetwijfeld vanaf het begin meteen inzitten en kan je projecten 3x zo snel afronden. 
 
+Ook heb ik geleerd om met tegenslagen om te gaan. Het was ons niet gelukt om instagram feed binnen te krijgen en we hebben 5 dagen vastgezeten met die probleem. Met hulp van Tomas heb ik geleerd om je niet te snel uit het veld te laten slaan, en gewoon kalm te blijven. "We hebben voorheen problemen gehad waarvan we dachten dat we het niet konden fixen, dus dit moeten we ook wel kunnen oplossen".
+
+Door nuxt ga je ook leren in componenten te werken. Dit zorgt ervoor dat je je problemen ook kleiner maakt waardoor je ze makkelijker kan oplossen. 
+
+Doordat we ook met diverse Api's hebben gewerkt hebben we ook geleerd hoe we ze effectief aan elkaar kunnen knopen en wat mogelijke problemen kunnen zijn.
