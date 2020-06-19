@@ -80,11 +80,43 @@ So I made sketches to keep an overview and to sketch out how I see the architect
 
 I setup serverMiddleware for the Spotify flow, so then I suggested putting the serverMiddleware modules in their according folders to seperate that logic and keep it tidy. We did that the same with the components and that worked out really well.
 
-#### Week 4
-### What I did
-### How that went
-### Feedback
+- Redis, uiteindelijk minder mee gedaan, maar valt op z'n plek
+- Middleware property anonymous, api watchers
+- Nuxt, component on ready draai, en bleef ook in andere routes draaien op achtergrond, maar buggy
+- Toen gekozen voor sdk logica in default layout en dan via de store met search component communicatie
+- Api express server middleware
 
+
+Joost wilde liever dat hij liedjes kon zoeken i.p.v. overzicht van liedjes.
+So I started with implementing that.
+Code snippet how we search and how a debounce should have been in place, but in the end was disabled for testing and because it didn’t quite work the way we wanted it to work
+
+
+- Debounce geprobeert on input, maar ging niet lekker, kan nog gefixt worden
+
+- Redis, uiteindelijk minder mee gedaan, maar valt op z'n plek
+- Middleware property anonymous, api watchers
+- Nuxt, component on ready draai, en bleef ook in andere routes draaien op achtergrond, maar buggy
+- Toen gekozen voor sdk logica in default layout en dan via de store met search component communicatie
+- Api express server middleware
+
+
+Joost wilde liever dat hij liedjes kon zoeken i.p.v. overzicht van liedjes.
+So I started with implementing that.
+Code snippet how we search and how a debounce should have been in place, but in the end was disabled for testing and because it didn’t quite work the way we wanted it to work
+
+```javascript
+ <SearchField ref="search" @getTracks="onSearch" />
+
+      <ul v-if="tracks.length" id="track-list" @getPlaying="getTrack">
+        <Track v-for="track in tracks" :key="track.id" :track="track" @click.native="getTrack(track)" />
+      </ul>
+```
+
+
+- Debounce geprobeert on input, maar ging niet lekker, kan nog gefixt worden
+
+#### Week 4
 ### Next level pair programming 
 
 
