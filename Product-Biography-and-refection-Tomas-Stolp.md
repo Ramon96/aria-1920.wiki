@@ -284,7 +284,7 @@ Then the data within the app had the wrong format. We know that Javascript and d
 
 
 
-### And then I struck me... I understood the asyncData cycle
+### And then it struck me... I understood the asyncData cycle
 It was quite late when I was thinking about it. And yes in the last week. Just randomly, I was thinking, when it all came together. Right now we use the data method to define what we want and then with async methods we get the data within the mounted lifecycle. That means the components get loaded and then the data gets fetched and assigned. Not really perfomant and nice. But we didn't really know better and trust me, I tried to find out. 
 
 Maybe it is because everything was new and then it just takes some time to see the bigger picture. I really invested a lot of time it reading docs, fora, tutorials etc. But some things just didn't make really sense yet. Until I was thinking about ```javascript <nuxt-link> ``` and the way it can prefetch the page you're the link leads to when the nuxt-link is within the viewport. 
@@ -299,8 +299,41 @@ This is something I tried to fix in the end, but with two days left we had more 
 
 
 ### Instagram 
-Styling rechtrekken en instagram aan de praat krijgen met php
+Then we had another issue. We tested the data we kinda scraped from Instagram inside our local enviroment. This worked perfectly but once we pushed it to the live Heroku server we got errors and we couldn't reach Instagram. Ramon was desperate to find out and then I joined in to look with him.
 
+We both couldn't find anything. It took us a long time of figuring out what was actually happening. Ramon thought it could be maybe because Instagram blocks something. And we found out that's the case.
+
+So then we thought, okay lets take a look at some existing Instagram scrapers. We asked Gijs en Menno about the topic because they seemed to have conquered this challenge already. Gijs had some tips and pointed out some scrapers we could use. We tried them, and one of them worked, the problem was however, same problem when we put it on Heroku. 
+
+Gijs and Menno also mentioned we can put a server in between to handle the data. However we didn't succeed yet. We were pretty desperate. We used Nanogram.js, which could retrieve the data, also on the Oege server. But that was a client-side scrapper and we needed some sort of enpoint which could return the processed JSON. If Heroku was no option, I started looking for a PHP scraper because we could use that. We tried to do it manually first with cURL requests, but it constantly returned the Insta login page and blocked our request.
+
+I found one and made a fake insta account so I could use the credentials within the scraper to retrieve what I need. With a $_GET['username'] global var I retrieved the username we needed from our app.
+
+This is a short snippet that does the main thing:
+
+```PHP
+$instagram->login();
+$instagram->saveSession();
+
+$user = $_GET['username'];
+
+$medias = $instagram -> getMedias($user, 25);
+
+$shortcodes = array_map('getShortCodes', $medias);
+
+echo json_encode($shortcodes);
+
+function getShortCodes ($item){
+
+   $id = $item->getId();
+
+   return Media::getCodeFromId($id);
+
+}
+
+```
+
+It echoes the encoded JSON, retrieve it within our API manager and then we send the response back again.
 
 
 
@@ -331,5 +364,19 @@ Styling rechtrekken en instagram aan de praat krijgen met php
 * Learned that you need to protect yourself and make a lot of time for documentation and other bussiness. Because changes and improvements will keep on coming anyway. Even though me myself sees a lot of improvements and features we could've made. It's good to let it go and be clear to the client and to yourself. Everyone benefits from that.
 
 ## Reflection and conclusion
+This minor and this Meesterproef was a rollercoaster. I've learned so much. Sometimes but falling and getting back up again. That's maybe a little dramatic, but you go through a process constantly where "failing" sometimes occur, but is the only option to get back up again with more wisdom.
 
+I've learned to collaborate even better. We get along really good, but sometimes even that can get in the way. I think everyone has that. At some point you're just a bit frustrated because it doesn't go the way you want, you thought you figured it out and then you all of the sudden you realize you're not really there yet. So I a process alone and together doesn't go perfect. Never goes perfect (we were pretty damn perfect), but I learned to not take it too hard. Not to get stuck into it. Just, let it be and know that tomorrow is new day and then you can rock again. And there is always a solution and I'll get there, we'll get there and we proofed that once more.
 
+I also learned why Nuxt exists. It took me some time to see the actual bigger picture, but I got it and I'm really proud I can explain now why you'd go for Nuxt or when you should not. Last year during the Tech Track later during the minor I've learned to get a good understanding of the core concepts of JS and other languages before diving into frameworks. Now it was time and it was good to be on the other side of the spectrum to check out why you actually would use a framework.
+
+At first though I was really enthusiastic about Nuxt, but it has a pretty big learning curve when it's all new to you. It was confusing and frustrating many times. But I kept on going on. But there were moments where I thought about whether it was the right choice or not to go along with Nuxt. But then I thought, if you don't try something new, you're never gonna find out and you'll never get gain that knowledge. We stripped Nuxt all the way down and because we kept on going and didn't give up, we made it to the finish-line anyway. Yes we could've had more features I thought, but no, we know what we did, we know how much power, time and energy we put into it. We know. If someone would disagree.. So be it, we put everything into it and I'm really proud of what we achieved. And that's what matters.
+
+Besides that I've learned so much more, about the JAMstack, about prerendering, SSR, Client-side rendering, about hydration, hybrid / universal apps, benefits and downsides, real-time polling instead of sockets, state management, making your own API, and so so many more things I can't all put together right now.
+
+I'm proud of Ramon and myself. We did really damn well together. I'm not just saying that as a friend, but also as a design and developer colleague. We grew so much individually and together. I've learned so much of him. We're a great team and this is definitely not the end of it.
+
+### Thanks to the teachers
+Koop, Joost, Laurens, Vasilis and many others, thanks a lot. I can't address it too much. With your help, feedback, energy, presence, we were able to have a once in a life-time experience. I really think it is. I'm proud that I was part of this unique minor. I'm never gonna forget this.
+
+Thanks again! And till we meet again!
