@@ -1,4 +1,4 @@
-## Table of contents
+## ~Table of contents~
 
 ## Process
 
@@ -95,13 +95,13 @@ So I started with implementing that.
 Code snippet how we search and how a debounce should have been in place, but in the end was disabled for testing and because it didn’t quite work the way we wanted it to work
 
 
-- Debounce geprobeert on input, maar ging niet lekker, kan nog gefixt worden
+~- Debounce geprobeert on input, maar ging niet lekker, kan nog gefixt worden~
 
-- Redis, uiteindelijk minder mee gedaan, maar valt op z'n plek
-- Middleware property anonymous, api watchers
-- Nuxt, component on ready draai, en bleef ook in andere routes draaien op achtergrond, maar buggy
-- Toen gekozen voor sdk logica in default layout en dan via de store met search component communicatie
-- Api express server middleware
+~- Redis, uiteindelijk minder mee gedaan, maar valt op z'n plek~
+~- Middleware property anonymous, api watchers~
+~- Nuxt, component on ready draai, en bleef ook in andere routes draaien op achtergrond, maar buggy~
+~- Toen gekozen voor sdk logica in default layout en dan via de store met search component communicatie~
+~- Api express server middleware~
 
 Joost rather wanted to be able to search for songs instead of an overview of the last saved songs.
 So I started with implementing that but before I started, I had to make a sketch to understand how the flow of data would possibly occur.
