@@ -90,7 +90,8 @@ I setup serverMiddleware for the Spotify flow, so then I suggested putting the s
 - Api express server middleware
 
 
-Joost wilde liever dat hij liedjes kon zoeken i.p.v. overzicht van liedjes.
+~Joost wilde liever dat hij liedjes kon zoeken i.p.v. overzicht van liedjes.~
+
 So I started with implementing that.
 Code snippet how we search and how a debounce should have been in place, but in the end was disabled for testing and because it didn’t quite work the way we wanted it to work
 
