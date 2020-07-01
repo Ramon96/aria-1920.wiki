@@ -83,26 +83,8 @@ So I made sketches to keep an overview and to sketch out how I see the architect
 
 I setup serverMiddleware for the Spotify flow, so then I suggested putting the serverMiddleware modules in their according folders to seperate that logic and keep it tidy. We did that the same with the components and that worked out really well.
 
-- Redis, uiteindelijk minder mee gedaan, maar valt op z'n plek
-- Middleware property anonymous, api watchers
-- Nuxt, component on ready draai, en bleef ook in andere routes draaien op achtergrond, maar buggy
-- Toen gekozen voor sdk logica in default layout en dan via de store met search component communicatie
-- Api express server middleware
-
-
-~Joost wilde liever dat hij liedjes kon zoeken i.p.v. overzicht van liedjes.~
-
 So I started with implementing that.
 Code snippet how we search and how a debounce should have been in place, but in the end was disabled for testing and because it didn’t quite work the way we wanted it to work
-
-
-~- Debounce geprobeert on input, maar ging niet lekker, kan nog gefixt worden~
-
-~- Redis, uiteindelijk minder mee gedaan, maar valt op z'n plek~
-~- Middleware property anonymous, api watchers~
-~- Nuxt, component on ready draai, en bleef ook in andere routes draaien op achtergrond, maar buggy~
-~- Toen gekozen voor sdk logica in default layout en dan via de store met search component communicatie~
-~- Api express server middleware~
 
 Joost rather wanted to be able to search for songs instead of an overview of the last saved songs.
 So I started with implementing that but before I started, I had to make a sketch to understand how the flow of data would possibly occur.
@@ -124,7 +106,10 @@ Within the SearchField component there's an input field:
 <input @focus="focus" id="search" ref="search" type="text" name="search" v-model=trackTerm @input="getTracks" placeholder="Search tracks...">
 ```
 
-There's an input event on the the field which triggers the components getTracks method that I made. The method looks like this:
+There's an input event on the field which triggers the components getTracks method that I made. 
+Initially I wanted to implement a debounce or throttle, to reduce calls, processing etc. I thought it could've one or the other depending on the UX of Spotify as well. I first thought about debouncing, it would be nice if someone typed very fast and for instance really knows what he or she is after, that you don't call the API every time the input value changes / every keypress. Then again that means that you only call it a certain amount of time after the last change of the input and only then you'd be able to see the result. While it looks like Spotify offers the results during your input as well. Maybe that's a debounce as well with a very very unnoticeable amount of time. Anyway, for test purposes we got rid of it for know, but I thought about it a lot.
+
+Anyway, the input event on the field triggers the method and the method looks like this:
 
 ```javascript
  async getTracks () {
