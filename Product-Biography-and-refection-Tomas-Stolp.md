@@ -37,19 +37,13 @@ We use the following scopes:
 
 More on authorisation scopes can be found over here: https://developer.spotify.com/documentation/general/guides/scopes/#user-top-read
 
-## Spotify SDK (beta)
-
-Setting things up 
-Experimenting with events and the list-items
-Basic list was there, we can retrieve data 
-
 
 
 
 #### Week 2
-## Started off with meeting Joost (dinsdag?)
-Meeting Vasilis, ging goed, maar visueel even een slag slaan voor gesprek Joost 
-Hebben we gedaan, we installed font-awesome for vue to have easy and consistent acces to a large set of icons. Especially brand icons like Spotify. 
+## Started off with meeting Joost
+Meeting with Vasilis, went well ging goed, but we needed to make a design iteration / sprint because Joost (and people in general) are drawn to what's visual of course. 
+So we did, we installed font-awesome for vue to have easy and consistent acces to a large set of icons. Especially brand icons like Spotify. 
 Ramon did some quality control over the styling of elements. Made color function which can be globally used, super cool while I was refactoring the HBS templates and styling minor things in between before we met Joost again.
 
 ## Feedback Code & design reviews
